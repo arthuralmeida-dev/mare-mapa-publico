@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T18:55:47.437Z",
+  "generatedAt": "2026-12-09T20:08:21.000Z",
   "title": "Design System: M.A.R.E",
   "extensions": {
     "colorMeta": {
@@ -9,14 +9,14 @@
         "displayName": "Azul Placa",
         "canonical": "#1F5FBF",
         "tonalRamp": [
-          "#0F213A",
-          "#13315E",
-          "#184281",
-          "#1C53A4",
-          "#4C7FCC",
-          "#84A7DC",
-          "#BCCFEC",
-          "#E9EFF9"
+          "#132239",
+          "#1C3963",
+          "#224E91",
+          "#2463C2",
+          "#568CDC",
+          "#93B2E1",
+          "#C6D5EC",
+          "#EDF1F8"
         ]
       },
       "placa-escura": {
@@ -24,14 +24,14 @@
         "displayName": "Azul Placa Escuro",
         "canonical": "#164A99",
         "tonalRamp": [
-          "#0D1C31",
-          "#0F284D",
-          "#123468",
-          "#144184",
-          "#456EAD",
-          "#7F9BC7",
-          "#B9C9E0",
-          "#E8EDF5"
+          "#13223A",
+          "#1B3865",
+          "#1F4D93",
+          "#2162C5",
+          "#548BDE",
+          "#91B2E3",
+          "#C5D5EC",
+          "#EDF1F8"
         ]
       },
       "placa-clara": {
@@ -39,149 +39,89 @@
         "displayName": "Azul Placa Claro",
         "canonical": "#DCE8FA",
         "tonalRamp": [
-          "#3F4349",
-          "#686F78",
-          "#939BA7",
-          "#BDC7D7",
-          "#E3EDFB",
-          "#ECF2FC",
-          "#F5F8FE",
-          "#FCFDFF"
+          "#13223A",
+          "#1B3865",
+          "#1F4E93",
+          "#2162C5",
+          "#538BDF",
+          "#91B2E3",
+          "#C5D5EC",
+          "#EDF1F8"
         ]
       },
-      "bandeira-crit": {
-        "role": "secondary",
-        "displayName": "Bandeira Vermelha",
-        "canonical": "#D8281E",
+      "areia": {
+        "role": "neutral",
+        "displayName": "Areia",
+        "canonical": "#F1E9D8",
         "tonalRamp": [
-          "#3E1312",
-          "#671915",
-          "#901E18",
-          "#B9241C",
-          "#E0534B",
-          "#EA8983",
-          "#F3BFBC",
-          "#FBEAE9"
+          "#332B1A",
+          "#574828",
+          "#7E6635",
+          "#A6853F",
+          "#C5A96D",
+          "#D4C3A0",
+          "#E5DDCC",
+          "#F6F4EF"
         ]
       },
-      "bandeira-aten": {
-        "role": "secondary",
-        "displayName": "Bandeira Amarela",
-        "canonical": "#F2B705",
+      "areia-funda": {
+        "role": "neutral",
+        "displayName": "Areia Funda",
+        "canonical": "#CDB98F",
         "tonalRamp": [
-          "#44370C",
-          "#72590A",
-          "#A17B08",
-          "#CF9D06",
-          "#F5C537",
-          "#F8D776",
-          "#FBE9B4",
-          "#FEF8E6"
+          "#302A1C",
+          "#53462D",
+          "#77643C",
+          "#9D8249",
+          "#BDA675",
+          "#CFC2A5",
+          "#E3DCCF",
+          "#F5F3EF"
         ]
       },
-      "bandeira-est": {
-        "role": "secondary",
-        "displayName": "Bandeira Verde",
-        "canonical": "#1E8A4C",
+      "chao": {
+        "role": "neutral",
+        "displayName": "Chão",
+        "canonical": "#F6F0E3",
         "tonalRamp": [
-          "#0F2C1E",
-          "#13452A",
-          "#175E36",
-          "#1B7743",
-          "#4BA170",
-          "#83BF9D",
-          "#BCDCC9",
-          "#E9F3ED"
+          "#342B19",
+          "#594926",
+          "#816832",
+          "#AB873A",
+          "#C9AB69",
+          "#D6C49E",
+          "#E6DECB",
+          "#F6F4EE"
         ]
       },
-      "crit-fundo": {
-        "role": "secondary",
-        "displayName": "Fundo Crítico",
-        "canonical": "#FBE3E1",
+      "chao-2": {
+        "role": "neutral",
+        "displayName": "Chão 2",
+        "canonical": "#ECE3D0",
         "tonalRamp": [
-          "#464243",
-          "#766D6D",
-          "#A79897",
-          "#D7C3C1",
-          "#FCE9E7",
-          "#FDF0EF",
-          "#FEF7F6",
-          "#FFFCFC"
+          "#312A1B",
+          "#55472B",
+          "#7A6538",
+          "#A18344",
+          "#C0A772",
+          "#D1C2A3",
+          "#E4DDCE",
+          "#F5F3EF"
         ]
       },
-      "aten-fundo": {
-        "role": "secondary",
-        "displayName": "Fundo Atenção",
-        "canonical": "#FDF1CC",
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "#FFFEFB",
         "tonalRamp": [
-          "#47453E",
-          "#777363",
-          "#A8A18A",
-          "#D9CFB0",
-          "#FDF4D6",
-          "#FEF7E3",
-          "#FEFBF0",
-          "#FFFEFA"
-        ]
-      },
-      "est-fundo": {
-        "role": "secondary",
-        "displayName": "Fundo Estável",
-        "canonical": "#DDF0E4",
-        "tonalRamp": [
-          "#3F4544",
-          "#69736E",
-          "#93A099",
-          "#BDCEC4",
-          "#E4F3E9",
-          "#ECF7F0",
-          "#F5FBF7",
-          "#FCFEFC"
-        ]
-      },
-      "crit-texto": {
-        "role": "secondary",
-        "displayName": "Texto Crítico",
-        "canonical": "#A31B13",
-        "tonalRamp": [
-          "#30100F",
-          "#4F1310",
-          "#6D1611",
-          "#8C1912",
-          "#B54942",
-          "#CC827D",
-          "#E3BBB8",
-          "#F6E8E7"
-        ]
-      },
-      "aten-texto": {
-        "role": "secondary",
-        "displayName": "Texto Atenção",
-        "canonical": "#7A5A00",
-        "tonalRamp": [
-          "#26200B",
-          "#3C2F08",
-          "#533F05",
-          "#694E02",
-          "#957B33",
-          "#B6A473",
-          "#D7CEB3",
-          "#F2EFE6"
-        ]
-      },
-      "est-texto": {
-        "role": "secondary",
-        "displayName": "Texto Estável",
-        "canonical": "#146438",
-        "tonalRamp": [
-          "#0D2219",
-          "#0F3421",
-          "#114529",
-          "#135732",
-          "#438360",
-          "#7EAA92",
-          "#B9D1C3",
-          "#E8F0EB"
+          "#40330C",
+          "#71580E",
+          "#A6800C",
+          "#E0AA05",
+          "#F6C73C",
+          "#F1D584",
+          "#F3E6BF",
+          "#FAF6EB"
         ]
       },
       "tinta": {
@@ -189,14 +129,14 @@
         "displayName": "Tinta",
         "canonical": "#14191C",
         "tonalRamp": [
-          "#0D0F12",
-          "#0F1214",
-          "#111417",
-          "#13171A",
-          "#434749",
-          "#7E8182",
-          "#B9BABB",
-          "#E8E8E8"
+          "#22272B",
+          "#384248",
+          "#4C5C66",
+          "#607785",
+          "#8A9DA8",
+          "#B1BCC3",
+          "#D4DADD",
+          "#F1F3F4"
         ]
       },
       "tinta-2": {
@@ -204,14 +144,14 @@
         "displayName": "Tinta 2",
         "canonical": "#4A5459",
         "tonalRamp": [
-          "#1A1E21",
-          "#272C30",
-          "#343B3F",
-          "#40494E",
-          "#6E767A",
-          "#9BA1A4",
-          "#C9CCCD",
-          "#EDEEEE"
+          "#242729",
+          "#3B4144",
+          "#525C60",
+          "#69767D",
+          "#909CA2",
+          "#B5BCBF",
+          "#D6DADB",
+          "#F2F2F3"
         ]
       },
       "tinta-3": {
@@ -219,89 +159,269 @@
         "displayName": "Tinta 3",
         "canonical": "#6B7479",
         "tonalRamp": [
-          "#222629",
-          "#363B3E",
-          "#495054",
-          "#5C6469",
-          "#899094",
-          "#AEB3B5",
-          "#D3D5D7",
-          "#F0F1F2"
-        ]
-      },
-      "chao": {
-        "role": "neutral",
-        "displayName": "Chão Caiado",
-        "canonical": "#F3F4F1",
-        "tonalRamp": [
-          "#444647",
-          "#737474",
-          "#A1A3A2",
-          "#D0D1CF",
-          "#F5F6F4",
-          "#F8F9F7",
-          "#FBFCFB",
-          "#FEFEFE"
-        ]
-      },
-      "chao-2": {
-        "role": "neutral",
-        "displayName": "Chão 2",
-        "canonical": "#E8EAE5",
-        "tonalRamp": [
-          "#424444",
-          "#6E706F",
-          "#9A9C9A",
-          "#C7C9C5",
-          "#EDEEEA",
-          "#F2F3F1",
-          "#F8F9F7",
-          "#FDFDFC"
-        ]
-      },
-      "papel": {
-        "role": "neutral",
-        "displayName": "Papel",
-        "canonical": "#FFFFFF",
-        "tonalRamp": [
-          "#47494A",
-          "#78797A",
-          "#A9AAAB",
-          "#DADBDB",
-          "#FFFFFF",
-          "#FFFFFF",
-          "#FFFFFF",
-          "#FFFFFF"
+          "#252728",
+          "#3D4143",
+          "#555B5E",
+          "#6C7579",
+          "#939B9F",
+          "#B7BBBE",
+          "#D7D9DA",
+          "#F2F2F3"
         ]
       },
       "linha": {
         "role": "neutral",
         "displayName": "Linha",
-        "canonical": "#D3D7D1",
+        "canonical": "#DCD1BA",
         "tonalRamp": [
-          "#3C3F3F",
-          "#646766",
-          "#8D908D",
-          "#B5B9B4",
-          "#DCDFDA",
-          "#E7E9E6",
-          "#F2F3F1",
-          "#FBFBFA"
+          "#2F291E",
+          "#504530",
+          "#726240",
+          "#977F4F",
+          "#B7A47B",
+          "#CCC0A8",
+          "#E1DCD0",
+          "#F5F3F0"
         ]
       },
       "mar": {
-        "role": "neutral",
+        "role": "tertiary",
         "displayName": "Mar",
         "canonical": "#BFD6EE",
         "tonalRamp": [
-          "#373F46",
-          "#5B6773",
-          "#808FA0",
-          "#A4B8CC",
-          "#CCDEF1",
-          "#DCE8F6",
-          "#ECF3FA",
-          "#F9FBFD"
+          "#172635",
+          "#233F5C",
+          "#2C5886",
+          "#3371B2",
+          "#6398CF",
+          "#9AB9DA",
+          "#CAD8E8",
+          "#EEF2F7"
+        ]
+      },
+      "mar-1": {
+        "role": "tertiary",
+        "displayName": "Mar 1 (raso)",
+        "canonical": "#A9CBEB",
+        "tonalRamp": [
+          "#162737",
+          "#21415F",
+          "#295B89",
+          "#2F75B7",
+          "#5F9BD3",
+          "#98BBDC",
+          "#C8D9E9",
+          "#EEF2F7"
+        ]
+      },
+      "mar-2": {
+        "role": "tertiary",
+        "displayName": "Mar 2",
+        "canonical": "#5E97D0",
+        "tonalRamp": [
+          "#182635",
+          "#25405B",
+          "#2F5984",
+          "#3773AF",
+          "#6699CC",
+          "#9CBAD8",
+          "#CAD9E7",
+          "#EEF2F6"
+        ]
+      },
+      "mar-3": {
+        "role": "tertiary",
+        "displayName": "Mar 3 (fundo)",
+        "canonical": "#2F6CA3",
+        "tonalRamp": [
+          "#182735",
+          "#24415B",
+          "#2F5B84",
+          "#3676AF",
+          "#669CCC",
+          "#9CBCD8",
+          "#CAD9E7",
+          "#EEF2F6"
+        ]
+      },
+      "ceu-1": {
+        "role": "tertiary",
+        "displayName": "Céu Alto",
+        "canonical": "#CFE1F4",
+        "tonalRamp": [
+          "#162637",
+          "#213F5F",
+          "#29588A",
+          "#2E71B7",
+          "#5F97D3",
+          "#98B9DC",
+          "#C8D8E9",
+          "#EDF2F7"
+        ]
+      },
+      "ceu-2": {
+        "role": "tertiary",
+        "displayName": "Céu de Areia",
+        "canonical": "#F3EEE2",
+        "tonalRamp": [
+          "#312B1B",
+          "#54482B",
+          "#796639",
+          "#A08545",
+          "#BFA973",
+          "#D1C3A4",
+          "#E4DDCE",
+          "#F5F4EF"
+        ]
+      },
+      "sol": {
+        "role": "tertiary",
+        "displayName": "Sol",
+        "canonical": "#F9D77E",
+        "tonalRamp": [
+          "#3E310E",
+          "#6D5413",
+          "#A07913",
+          "#D79F0F",
+          "#EEBF44",
+          "#ECD088",
+          "#F1E3C1",
+          "#F9F5EB"
+        ]
+      },
+      "bandeira-crit": {
+        "role": "secondary",
+        "displayName": "Bandeira Vermelha",
+        "canonical": "#D8281E",
+        "tonalRamp": [
+          "#3A1512",
+          "#651E1A",
+          "#94251F",
+          "#C62920",
+          "#DF5A53",
+          "#E39591",
+          "#EDC7C5",
+          "#F8EDED"
+        ]
+      },
+      "bandeira-aten": {
+        "role": "secondary",
+        "displayName": "Bandeira Amarela",
+        "canonical": "#F2B705",
+        "tonalRamp": [
+          "#3F330D",
+          "#6F5810",
+          "#A37E0F",
+          "#DCA80A",
+          "#F2C640",
+          "#EFD486",
+          "#F2E5C0",
+          "#FAF6EB"
+        ]
+      },
+      "bandeira-est": {
+        "role": "secondary",
+        "displayName": "Bandeira Verde",
+        "canonical": "#1E8A4C",
+        "tonalRamp": [
+          "#153724",
+          "#20603B",
+          "#288B52",
+          "#2CB968",
+          "#5DD590",
+          "#97DDB5",
+          "#C8EAD6",
+          "#EDF7F2"
+        ]
+      },
+      "crit-fundo": {
+        "role": "secondary",
+        "displayName": "Fundo Crítico",
+        "canonical": "#FBE3E1",
+        "tonalRamp": [
+          "#3A1512",
+          "#66201A",
+          "#94271E",
+          "#C72C1F",
+          "#E05D52",
+          "#E49790",
+          "#EDC8C5",
+          "#F8EDEC"
+        ]
+      },
+      "aten-fundo": {
+        "role": "secondary",
+        "displayName": "Fundo Atenção",
+        "canonical": "#FDF1CC",
+        "tonalRamp": [
+          "#3E330E",
+          "#6D5712",
+          "#A17E12",
+          "#D8A60D",
+          "#EFC543",
+          "#EDD488",
+          "#F1E5C1",
+          "#F9F6EB"
+        ]
+      },
+      "est-fundo": {
+        "role": "secondary",
+        "displayName": "Fundo Estável",
+        "canonical": "#DDF0E4",
+        "tonalRamp": [
+          "#1C3024",
+          "#2D533B",
+          "#3B7751",
+          "#489D68",
+          "#75BD90",
+          "#A5CFB5",
+          "#CFE3D6",
+          "#EFF5F1"
+        ]
+      },
+      "crit-texto": {
+        "role": "secondary",
+        "displayName": "Texto Crítico",
+        "canonical": "#A31B13",
+        "tonalRamp": [
+          "#3B1412",
+          "#671D19",
+          "#96231C",
+          "#C9261C",
+          "#E25850",
+          "#E5948F",
+          "#EDC6C4",
+          "#F8EDEC"
+        ]
+      },
+      "aten-texto": {
+        "role": "secondary",
+        "displayName": "Texto Atenção",
+        "canonical": "#7A5A00",
+        "tonalRamp": [
+          "#40330C",
+          "#71570E",
+          "#A67E0C",
+          "#E0A705",
+          "#F6C53C",
+          "#F1D484",
+          "#F3E5BF",
+          "#FAF6EB"
+        ]
+      },
+      "est-texto": {
+        "role": "secondary",
+        "displayName": "Texto Estável",
+        "canonical": "#146438",
+        "tonalRamp": [
+          "#153825",
+          "#1F613C",
+          "#268D54",
+          "#2ABC6B",
+          "#5BD793",
+          "#96DFB7",
+          "#C7EAD7",
+          "#EDF7F2"
         ]
       },
       "realce-novo": {
@@ -309,29 +429,29 @@
         "displayName": "Realce Novo",
         "canonical": "#EEF4FD",
         "tonalRamp": [
-          "#43464A",
-          "#71747A",
-          "#9EA3A9",
-          "#CCD1D9",
-          "#F1F6FD",
-          "#F6F9FE",
-          "#FAFCFE",
-          "#FDFEFF"
+          "#12223B",
+          "#193867",
+          "#1C4D96",
+          "#1C61C9",
+          "#508AE2",
+          "#8FB2E5",
+          "#C4D5ED",
+          "#ECF1F8"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Número da nota e grandes algarismos (52px; 44, 30 e 22 a 26px em indicadores e KPIs)."
+        "purpose": "Número da nota ao lado do mastro (84px); índice da empresa em 104px; números de apoio em 30, 22 a 26 e 18px."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Título de cada tela, caixa-alta."
+        "purpose": "Título de tela pintado na placa, caixa-alta; 36px a partir de 960px, 24px no mapa no celular."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Título de bloco, popup, faixa de alerta e passos, caixa-alta."
+        "purpose": "Título de bloco e popup, faixa de alerta (19px), passos (17px), caixa-alta."
       },
       "body": {
         "displayName": "Body",
@@ -345,18 +465,33 @@
     "shadows": [
       {
         "name": "sombra",
-        "value": "0 1px 2px rgba(20,25,28,.08), 0 6px 16px -8px rgba(20,25,28,.18)",
-        "purpose": "Blocos, faixa de alerta, botões do mapa, botão da demo."
+        "value": "0 1px 0 rgba(84,62,24,.07), 4px 8px 20px -10px rgba(84,62,24,.34)",
+        "purpose": "Sombra de sol baixa: blocos, pranchas, controles do mapa, etiqueta de lugar."
       },
       {
         "name": "sombra-alta",
-        "value": "0 2px 4px rgba(20,25,28,.1), 0 18px 36px -14px rgba(20,25,28,.35)",
-        "purpose": "Moldura do celular, popup do mapa, barra da demo."
+        "value": "0 2px 0 rgba(84,62,24,.08), 10px 18px 36px -16px rgba(64,46,16,.5)",
+        "purpose": "Sombra de sol alta: placa do título, cartão da nota, faixa de alerta, celular, popup, barra da demo, folha Sobre."
+      },
+      {
+        "name": "chapa-pintada",
+        "value": "inset 0 2px 0 rgba(255,255,255,.22), inset 0 -3px 0 rgba(0,0,0,.12)",
+        "purpose": "Brilho e escurecimento internos da placa do título, somados à sombra-alta."
       },
       {
         "name": "sombra-balao",
         "value": "0 1px 1px rgba(20,25,28,.12)",
-        "purpose": "Mensagens da conversa."
+        "purpose": "Mensagens e campo da conversa."
+      },
+      {
+        "name": "sombra-pano",
+        "value": "drop-shadow(3px 4px 3px rgba(20,25,28,.3))",
+        "purpose": "Filtro da bandeira do mastro."
+      },
+      {
+        "name": "letra-pintada",
+        "value": "0 2px 0 rgba(10,30,70,.35)",
+        "purpose": "text-shadow de relevo só para letra branca sobre chapa azul (0 3px 0 no índice de 104px)."
       }
     ],
     "motion": [
@@ -373,12 +508,17 @@
       {
         "name": "msg",
         "value": "300ms",
-        "purpose": "Entrada de mensagem e barra da demo."
+        "purpose": "Entrada de mensagem, chip de relato, cartão da nota e barra da demo."
       },
       {
         "name": "bandeira-sobe",
         "value": "1s",
-        "purpose": "Bandeira subindo até a nota no mastro."
+        "purpose": "Bandeira e adriça subindo até a nota no mastro."
+      },
+      {
+        "name": "tremula",
+        "value": "1.4s ease-out, 1 vez",
+        "purpose": "Bandeira tremula uma única vez quando a confiança é alta."
       },
       {
         "name": "crava",
@@ -389,6 +529,26 @@
         "name": "pulso",
         "value": "1.6s infinite",
         "purpose": "Pulso vermelho na base do relato novo; some com reduced-motion."
+      },
+      {
+        "name": "chama",
+        "value": "2.4s infinite, atraso 1s",
+        "purpose": "Anel que pulsa no play do chip \"Relato desta madrugada\"."
+      },
+      {
+        "name": "alerta-in",
+        "value": "500ms",
+        "purpose": "Faixa de alerta e queda do índice entrando."
+      },
+      {
+        "name": "repasse",
+        "value": "1.1s",
+        "purpose": "Repasse novo da Rede Segura deslizando com halo verde."
+      },
+      {
+        "name": "sobe",
+        "value": "350ms",
+        "purpose": "Folha Sobre subindo do pé da tela."
       },
       {
         "name": "botao",
@@ -422,23 +582,31 @@
       "refersTo": "button-primary",
       "description": "Ação principal: tinta, borda de 2px, 44px.",
       "html": "<button class=\"ds-bt\">Abrir no mapa</button>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-bt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:var(--raio);border:2px solid var(--tinta);background:var(--tinta);color:#fff;font:700 15px var(--f-texto);cursor:pointer;transition:transform .12s var(--ease),background .15s}.ds-bt:hover{background:#2A3236;transform:translateY(-1px)}.ds-bt:active{transform:translateY(1px)}.ds-bt:focus-visible{outline:3px solid var(--placa);outline-offset:2px}"
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-bt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:var(--raio);border:2px solid var(--tinta);background:var(--tinta);color:#fff;font:700 15px var(--f-texto);cursor:pointer;transition:transform .12s var(--ease),background .15s}.ds-bt:hover{background:#2A3236;transform:translateY(-1px)}.ds-bt:active{transform:translateY(1px)}.ds-bt:focus-visible{outline:3px solid var(--placa);outline-offset:2px}"
     },
     {
-      "name": "Botão Secundário",
+      "name": "Botão Secundário e Feito",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "Ação de apoio: papel com borda de tinta.",
-      "html": "<button class=\"ds-bt-sec\">Baixar relatório</button>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-bt-sec{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:var(--raio);border:2px solid var(--tinta);background:var(--papel);color:var(--tinta);font:700 15px var(--f-texto);cursor:pointer;transition:transform .12s var(--ease),background .15s}.ds-bt-sec:hover{background:var(--chao);transform:translateY(-1px)}.ds-bt-sec:focus-visible{outline:3px solid var(--placa);outline-offset:2px}"
+      "description": "Ação de apoio em papel; depois de concluída, a ação vira o par estável.",
+      "html": "<button class=\"ds-bt-sec\">Baixar relatório</button> <button class=\"ds-bt-feito\" disabled><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 16V11a6 6 0 0 1 12 0v5l2 2H4z\"/><path d=\"M10 21h4\"/></svg> Equipe avisada</button>",
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-bt-sec,.ds-bt-feito{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:var(--raio);border:2px solid var(--tinta);background:var(--papel);color:var(--tinta);font:700 15px var(--f-texto);cursor:pointer;transition:transform .12s var(--ease),background .15s}.ds-bt-sec:hover{background:var(--chao);transform:translateY(-1px)}.ds-bt-sec:active{transform:translateY(1px)}.ds-bt-sec:focus-visible{outline:3px solid var(--placa);outline-offset:2px}.ds-bt-feito{background:var(--est-fundo);color:var(--est-texto);border-color:var(--est-texto);cursor:default}"
     },
     {
       "name": "Barra de Placa",
       "kind": "nav",
       "refersTo": "barra-placa",
-      "description": "Topo fixo azul com marca condensada e botão da demo.",
-      "html": "<header class=\"ds-placa\"><span class=\"ds-placa-nome\">M.A.R.E</span><button class=\"ds-demo\">Iniciar demo</button></header>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-placa{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 12px 0 14px;background:var(--placa);color:#fff;border-bottom:3px solid var(--tinta)}.ds-placa-nome{font:700 24px/1 var(--f-placa);letter-spacing:.06em}.ds-demo{min-height:44px;padding:0 16px;border:2px solid #fff;border-radius:var(--raio);background:var(--tinta);color:#fff;font:700 17px/1 var(--f-placa);letter-spacing:.05em;text-transform:uppercase;box-shadow:var(--sombra);cursor:pointer;transition:transform .12s var(--ease)}.ds-demo:hover{background:#222B30;transform:translateY(-1px)}.ds-demo:focus-visible{outline:3px solid var(--bandeira-aten);outline-offset:2px}"
+      "description": "Topo fixo azul: marca, chip de maré, botão Sobre e o botão Apresentar discreto.",
+      "html": "<header class=\"ds-placa\"><span class=\"ds-nome\">M.A.R.E</span><span class=\"ds-acoes\"><span class=\"ds-mare\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M2 15c2.5 0 2.5-3 5-3s2.5 3 5 3 2.5-3 5-3 2.5 3 5 3\"/><path d=\"M2 9c2.5 0 2.5-3 5-3s2.5 3 5 3 2.5-3 5-3 2.5 3 5 3\"/></svg>Maré grande em <b>4 dias</b></span><button class=\"ds-sobre\" aria-label=\"Sobre esta versão\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v6M12 7.5v.5\"/></svg></button><button class=\"ds-apresentar\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"currentColor\"><path d=\"M7 4v16l13-8z\"/></svg>Apresentar</button></span></header>",
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-placa{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px;padding:0 12px 0 14px;background:var(--placa);color:#fff;border-bottom:3px solid var(--tinta);font-family:var(--f-texto)}.ds-nome{font:700 24px/1 var(--f-placa);letter-spacing:.06em}.ds-acoes{display:flex;align-items:center;gap:6px}.ds-mare{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px;border-radius:17px;background:rgba(255,255,255,.12);font-size:13px;color:#E4EDFA;white-space:nowrap}.ds-mare svg{width:18px;height:18px;color:var(--mar-1)}.ds-mare b{color:#fff}.ds-sobre{width:44px;height:44px;border:0;border-radius:var(--raio);background:none;color:#D6E3F7;display:grid;place-items:center;cursor:pointer;transition:background .15s,color .15s}.ds-sobre:hover{background:rgba(255,255,255,.12);color:#fff}.ds-apresentar{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px 0 10px;border:1.5px solid rgba(255,255,255,.55);border-radius:var(--raio);background:transparent;color:#fff;font:700 15px/1 var(--f-placa);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:transform .12s var(--ease),background .15s,border-color .15s}.ds-apresentar:hover{background:rgba(255,255,255,.12);border-color:#fff}.ds-apresentar:active{transform:translateY(1px) scale(.98)}.ds-sobre:focus-visible,.ds-apresentar:focus-visible{outline:3px solid #fff;outline-offset:2px}"
+    },
+    {
+      "name": "Cena com Placa do Título",
+      "kind": "custom",
+      "refersTo": "placa-titulo",
+      "description": "Assinatura: céu, sol, mar com espuma e o título pintado numa placa azul fincada na areia.",
+      "html": "<header class=\"ds-cena\"><div class=\"ds-ceu\"><span class=\"ds-sol\"></span><svg class=\"ds-mar\" viewBox=\"0 0 1440 64\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 14 C160 8 320 20 520 14 S880 6 1080 14 S1340 22 1440 12 V52 C1320 56 1180 49 1040 53 S780 58 640 52 S330 48 200 54 S60 56 0 52 Z\" fill=\"#A9CBEB\"/><path d=\"M0 26 C220 19 420 34 640 27 S1020 18 1220 28 S1400 32 1440 26 V52 C1320 56 1180 49 1040 53 S780 58 640 52 S330 48 200 54 S60 56 0 52 Z\" fill=\"#5E97D0\"/><path d=\"M0 38 C260 32 500 46 760 39 S1220 31 1440 41 V52 C1320 56 1180 49 1040 53 S780 58 640 52 S330 48 200 54 S60 56 0 52 Z\" fill=\"#2F6CA3\"/><path d=\"M1440 52 C1320 56 1180 49 1040 53 S780 58 640 52 S330 48 200 54 S60 56 0 52\" stroke=\"#fff\" stroke-width=\"2.4\" fill=\"none\" opacity=\".9\"/></svg></div><div class=\"ds-cont\"><div class=\"ds-placa-tit\"><h1>Gestor público</h1></div></div></header>",
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-cena{position:relative;overflow:hidden;background:var(--areia)}.ds-ceu{position:absolute;inset:0;background:linear-gradient(180deg,var(--ceu-1) 0%,#E3ECF3 52%,var(--ceu-2) 78%,transparent 100%)}.ds-sol{position:absolute;right:13%;bottom:26px;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#FFF3CC 0 34%,var(--sol) 35% 58%,rgba(249,215,126,0) 59%);box-shadow:0 0 60px 26px rgba(249,215,126,.35)}.ds-mar{position:absolute;left:0;right:0;bottom:0;width:100%;height:50px;display:block}.ds-cont{position:relative;padding:16px 14px 40px}.ds-placa-tit{position:relative;display:inline-block;padding:9px 18px 10px;color:#fff;border:3px solid var(--tinta);border-radius:6px;background-image:radial-gradient(circle at 8px 8px,#E9EEF5 0 2px,#0E3A7A 2.6px,transparent 3.2px),radial-gradient(circle at calc(100% - 8px) 8px,#E9EEF5 0 2px,#0E3A7A 2.6px,transparent 3.2px),radial-gradient(circle at 8px calc(100% - 8px),#E9EEF5 0 2px,#0E3A7A 2.6px,transparent 3.2px),radial-gradient(circle at calc(100% - 8px) calc(100% - 8px),#E9EEF5 0 2px,#0E3A7A 2.6px,transparent 3.2px),linear-gradient(180deg,#2A6BCC,var(--placa) 60%,#1B56AE);box-shadow:inset 0 2px 0 rgba(255,255,255,.22),inset 0 -3px 0 rgba(0,0,0,.12),var(--sombra-alta)}.ds-placa-tit::before,.ds-placa-tit::after{content:\"\";position:absolute;top:100%;width:7px;height:34px;margin-top:3px;border-radius:0 0 2px 2px;background:linear-gradient(90deg,#3B2A16,#6E5233 45%,#3B2A16);box-shadow:4px 6px 8px -4px rgba(64,46,16,.5)}.ds-placa-tit::before{left:22px}.ds-placa-tit::after{right:22px}.ds-placa-tit h1{margin:0;font:700 30px/1 var(--f-placa);letter-spacing:.03em;text-transform:uppercase;text-shadow:0 2px 0 rgba(10,30,70,.35)}"
     },
     {
       "name": "Abas",
@@ -446,7 +614,7 @@
       "refersTo": "aba-ativa",
       "description": "Navegação entre as quatro telas; régua azul na ativa.",
       "html": "<nav class=\"ds-abas\"><a href=\"#\" aria-current=\"page\">Pescador</a><a href=\"#\">Mapa</a><a href=\"#\">Gestor</a><a href=\"#\">Empresa</a></nav>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-abas{display:grid;grid-template-columns:repeat(4,1fr);height:62px;background:var(--papel);border-top:2px solid var(--tinta)}.ds-abas a{position:relative;display:flex;align-items:center;justify-content:center;font:600 12.5px var(--f-texto);color:var(--tinta-3);text-decoration:none;transition:color .15s}.ds-abas a:hover{color:var(--tinta)}.ds-abas a[aria-current=page]{color:var(--placa-escura)}.ds-abas a[aria-current=page]::before{content:\"\";position:absolute;top:-2px;left:22%;right:22%;height:4px;background:var(--placa);border-radius:0 0 3px 3px}.ds-abas a:focus-visible{outline:3px solid var(--placa);outline-offset:-3px}"
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-abas{display:grid;grid-template-columns:repeat(4,1fr);height:62px;background:var(--papel);border-top:2px solid var(--tinta)}.ds-abas a{position:relative;display:flex;align-items:center;justify-content:center;font:600 12.5px var(--f-texto);color:var(--tinta-3);text-decoration:none;transition:color .15s}.ds-abas a:hover{color:var(--tinta)}.ds-abas a[aria-current=page]{color:var(--placa-escura)}.ds-abas a[aria-current=page]::before{content:\"\";position:absolute;top:-2px;left:22%;right:22%;height:4px;background:var(--placa);border-radius:0 0 3px 3px}.ds-abas a:focus-visible{outline:3px solid var(--placa);outline-offset:-3px}"
     },
     {
       "name": "Selos de Status",
@@ -454,15 +622,15 @@
       "refersTo": "selo-crit",
       "description": "Bandeira recortada mais nome do status, no par fundo e texto.",
       "html": "<span class=\"ds-selo ds-crit\">Crítico</span> <span class=\"ds-selo ds-aten\">Atenção</span> <span class=\"ds-selo ds-est\">Estável</span>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-selo{display:inline-flex;align-items:center;gap:6px;padding:3px 9px 3px 6px;border-radius:3px;font:700 13px/1.3 var(--f-texto)}.ds-selo::before{content:\"\";width:10px;height:10px;clip-path:polygon(0 0,100% 0,72% 50%,100% 100%,0 100%);background:currentColor}.ds-crit{background:var(--crit-fundo);color:var(--crit-texto)}.ds-aten{background:var(--aten-fundo);color:var(--aten-texto)}.ds-est{background:var(--est-fundo);color:var(--est-texto)}"
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-selo{display:inline-flex;align-items:center;gap:6px;padding:3px 9px 3px 6px;border-radius:3px;font:700 13px/1.3 var(--f-texto)}.ds-selo::before{content:\"\";width:10px;height:10px;clip-path:polygon(0 0,100% 0,72% 50%,100% 100%,0 100%);background:currentColor}.ds-crit{background:var(--crit-fundo);color:var(--crit-texto)}.ds-aten{background:var(--aten-fundo);color:var(--aten-texto)}.ds-est{background:var(--est-fundo);color:var(--est-texto)}"
     },
     {
       "name": "Bloco",
       "kind": "card",
       "refersTo": "bloco",
-      "description": "Placa branca de conteúdo sobre o chão caiado.",
-      "html": "<section class=\"ds-bloco\"><h2>Pontos fixos</h2><p>Recuo acumulado por maré grande.</p></section>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-bloco{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio-g);padding:16px;box-shadow:var(--sombra);font:500 15px/1.45 var(--f-texto);color:var(--tinta)}.ds-bloco h2{margin:0 0 10px;font:700 18px/1.15 var(--f-placa);text-transform:uppercase;letter-spacing:.03em}.ds-bloco p{margin:0;color:var(--tinta-2);font-size:14px}"
+      "description": "Placa de papel quente sobre a areia, com sombra de sol.",
+      "html": "<div class=\"ds-areia\"><section class=\"ds-bloco\"><h2>Pontos fixos</h2><p>Recuo acumulado por maré grande.</p></section></div>",
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-areia{padding:18px;background:var(--areia)}.ds-bloco{background:var(--papel);border:1px solid rgba(84,62,24,.1);border-radius:var(--raio-g);padding:16px;box-shadow:var(--sombra);font:500 15px/1.45 var(--f-texto);color:var(--tinta)}.ds-bloco h2{margin:0 0 10px;font:700 18px/1.15 var(--f-placa);text-transform:uppercase;letter-spacing:.03em}.ds-bloco p{margin:0;color:var(--tinta-2);font-size:14px}"
     },
     {
       "name": "Filtro",
@@ -470,44 +638,50 @@
       "refersTo": "campo-select",
       "description": "Select de 44px com borda de tinta e rótulo acima.",
       "html": "<label class=\"ds-filtro\">Status<select><option>Todos</option><option>Crítico</option></select></label>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-filtro{display:grid;gap:3px;font:700 12px var(--f-texto);color:var(--tinta-2)}.ds-filtro select{min-height:44px;padding:0 30px 0 10px;border:2px solid var(--tinta);border-radius:var(--raio);background:var(--papel) url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2314191C' stroke-width='2'/%3E%3C/svg%3E\") no-repeat right 10px center;appearance:none;font:600 14px var(--f-texto);color:var(--tinta)}.ds-filtro select:focus-visible{outline:3px solid var(--placa);outline-offset:2px}"
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-filtro{display:grid;gap:3px;font:700 12px var(--f-texto);color:var(--tinta-2)}.ds-filtro select{min-height:44px;padding:0 30px 0 10px;border:2px solid var(--tinta);border-radius:var(--raio);background:var(--papel) url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2314191C' stroke-width='2'/%3E%3C/svg%3E\") no-repeat right 10px center;appearance:none;font:600 14px var(--f-texto);color:var(--tinta)}.ds-filtro select:focus-visible{outline:3px solid var(--placa);outline-offset:2px}"
     },
     {
       "name": "Mastro da Nota",
       "kind": "custom",
       "refersTo": "mastro",
-      "description": "Assinatura: a nota de 0 a 100 é a altura da bandeira no mastro.",
-      "html": "<div class=\"ds-nota\"><div class=\"ds-mastro\"><i class=\"ds-pau\"></i><i class=\"ds-band\" style=\"bottom:78%\"></i></div><div><b class=\"ds-num\">78<small>/100</small></b><p class=\"ds-faixa\">Confiança alta</p></div></div>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-nota{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px;background:var(--papel);border:2px solid var(--tinta);border-radius:var(--raio-g);font-family:var(--f-texto)}.ds-mastro{position:relative;min-height:160px}.ds-pau{position:absolute;left:12px;top:6px;bottom:0;width:4px;background:var(--tinta);border-radius:2px}.ds-band{position:absolute;left:16px;width:44px;height:30px;transform:translateY(100%);background:#1E8A4C;clip-path:polygon(0 0,100% 0,72% 50%,100% 100%,0 100%);transition:bottom 1s var(--ease)}.ds-nota:hover .ds-band{bottom:60%!important}.ds-num{font:700 52px/.9 var(--f-placa)}.ds-num small{font-size:20px;color:var(--tinta-3)}.ds-faixa{margin:6px 0 0;font-weight:700;font-size:13px;color:var(--est-texto)}"
+      "description": "Assinatura: a nota de 0 a 100 é a altura de uma bandeira de pano num mastro galvanizado.",
+      "html": "<div class=\"ds-nota\"><div class=\"ds-mastro\"><i class=\"ds-pau\"></i><i class=\"ds-base\"></i><i class=\"ds-band\" style=\"bottom:78%\"></i></div><div><b class=\"ds-num\">78<small>/100</small></b><p class=\"ds-faixa\">Confiança alta</p></div></div>",
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-nota{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:14px;background:var(--papel) linear-gradient(180deg,rgba(191,214,238,.35),rgba(191,214,238,0) 46%);border:2px solid var(--tinta);border-radius:var(--raio-g);box-shadow:var(--sombra-alta);font-family:var(--f-texto)}.ds-mastro{position:relative;min-height:200px}.ds-pau{position:absolute;left:11px;top:4px;bottom:6px;width:6px;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,#2A3236,#9AA4AA 40%,#5B656A 70%,#2A3236);box-shadow:3px 4px 6px -3px rgba(20,25,28,.4)}.ds-base{position:absolute;left:0;bottom:0;width:28px;height:8px;border-radius:50% 50% 2px 2px/70% 70% 2px 2px;background:linear-gradient(180deg,#D9C79F,var(--areia-funda))}.ds-band{position:absolute;left:17px;width:46px;height:30px;transform:translateY(100%);filter:drop-shadow(3px 4px 3px rgba(20,25,28,.3));transition:bottom 1s var(--ease)}.ds-band::before{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.12),rgba(255,255,255,.18) 35%,rgba(0,0,0,.08) 70%,rgba(255,255,255,.1)),var(--bandeira-est);clip-path:polygon(0 0,100% 0,78% 50%,100% 100%,0 100%)}.ds-nota:hover .ds-band{bottom:60%!important}.ds-num{font:700 84px/.82 var(--f-placa);letter-spacing:-.02em}.ds-num small{font-size:22px;color:var(--tinta-3);font-weight:600;letter-spacing:0;margin-left:4px}.ds-faixa{margin:6px 0 0;font-weight:700;font-size:13px;color:var(--est-texto)}"
     },
     {
       "name": "Faixa de Alerta",
       "kind": "custom",
       "refersTo": "faixa-alerta",
-      "description": "Alerta do trecho para o gestor, em crit-fundo com contorno de tinta.",
-      "html": "<div class=\"ds-alerta\"><span class=\"ds-ic\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 3l10 18H2z\"/><path d=\"M12 10v5M12 18v.5\"/></svg></span><div><h2>Trecho crítico em São Miguel</h2><p>Relato validado com maré e vizinhos.</p></div></div>",
-      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--chao:#F3F4F1;--papel:#FFFFFF;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#D3D7D1;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--raio:4px;--raio-g:8px;--sombra:0 1px 2px rgba(20,25,28,.08),0 6px 16px -8px rgba(20,25,28,.18);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-alerta{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:14px;border:2px solid var(--tinta);border-radius:var(--raio-g);background:var(--crit-fundo);box-shadow:var(--sombra);font-family:var(--f-texto)}.ds-ic{width:40px;height:40px;border-radius:var(--raio);background:var(--bandeira-crit);color:#fff;display:grid;place-items:center}.ds-alerta h2{margin:0;font:700 19px/1.15 var(--f-placa);text-transform:uppercase;letter-spacing:.02em}.ds-alerta p{margin:3px 0 0;font-size:13.5px;color:#4A2A27}"
+      "description": "Alerta do trecho: fita de obra no topo, contagem até a maré grande e ação de avisar a equipe.",
+      "html": "<div class=\"ds-alerta\"><span class=\"ds-ic\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 2 20h20z\"/><path d=\"M12 10v4M12 17v.5\"/></svg></span><div><h2>Trecho crítico em São Miguel</h2><p class=\"ds-cont\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M2 15c2.5 0 2.5-3 5-3s2.5 3 5 3 2.5-3 5-3 2.5 3 5 3\"/><path d=\"M2 9c2.5 0 2.5-3 5-3s2.5 3 5 3 2.5-3 5-3 2.5 3 5 3\"/></svg><span>Maré grande em <b>4 dias</b></span></p><button class=\"ds-bt-al\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 16V11a6 6 0 0 1 12 0v5l2 2H4z\"/><path d=\"M10 21h4\"/></svg> Avisar equipe do trecho</button></div></div>",
+      "css": ":root{--placa:#1F5FBF;--placa-escura:#164A99;--placa-clara:#DCE8FA;--areia:#F1E9D8;--areia-funda:#CDB98F;--chao:#F6F0E3;--chao-2:#ECE3D0;--papel:#FFFEFB;--tinta:#14191C;--tinta-2:#4A5459;--tinta-3:#6B7479;--linha:#DCD1BA;--mar-1:#A9CBEB;--mar-2:#5E97D0;--mar-3:#2F6CA3;--ceu-1:#CFE1F4;--ceu-2:#F3EEE2;--sol:#F9D77E;--crit-fundo:#FBE3E1;--aten-fundo:#FDF1CC;--est-fundo:#DDF0E4;--crit-texto:#A31B13;--aten-texto:#7A5A00;--est-texto:#146438;--bandeira-crit:#D8281E;--bandeira-aten:#F2B705;--bandeira-est:#1E8A4C;--raio:4px;--raio-g:8px;--sombra:0 1px 0 rgba(84,62,24,.07),4px 8px 20px -10px rgba(84,62,24,.34);--sombra-alta:0 2px 0 rgba(84,62,24,.08),10px 18px 36px -16px rgba(64,46,16,.5);--f-texto:\"Barlow\",system-ui,sans-serif;--f-placa:\"Barlow Condensed\",\"Barlow\",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);} .ds-alerta{position:relative;display:grid;grid-template-columns:auto 1fr;gap:12px;padding:20px 14px 14px;border:2px solid var(--tinta);border-radius:var(--raio-g);background:var(--crit-fundo);box-shadow:var(--sombra-alta);overflow:hidden;font-family:var(--f-texto)}.ds-alerta::before{content:\"\";position:absolute;left:0;right:0;top:0;height:7px;background:repeating-linear-gradient(-45deg,var(--bandeira-crit) 0 12px,var(--tinta) 12px 18px)}.ds-ic{width:40px;height:40px;border-radius:var(--raio);background:var(--bandeira-crit);color:#fff;display:grid;place-items:center}.ds-alerta h2{margin:0;font:700 19px/1.15 var(--f-placa);text-transform:uppercase;letter-spacing:.02em}.ds-cont{display:flex;align-items:center;gap:8px;margin:8px 0 0;padding:6px 10px;border-radius:var(--raio);background:rgba(255,255,255,.7);color:var(--tinta);font-size:13.5px}.ds-cont svg{color:var(--placa);flex:none}.ds-bt-al{display:inline-flex;align-items:center;gap:8px;margin-top:10px;min-height:44px;padding:0 16px;border-radius:var(--raio);border:2px solid var(--tinta);background:var(--tinta);color:#fff;font:700 15px var(--f-texto);cursor:pointer;transition:transform .12s var(--ease),background .15s}.ds-bt-al:hover{background:#2A3236;transform:translateY(-1px)}.ds-bt-al:focus-visible{outline:3px solid var(--placa);outline-offset:2px}"
     }
   ],
   "narrative": {
     "northStar": "A Placa de Praia",
-    "overview": "A interface se comporta como a sinalização de uma praia guarnecida: uma placa azul no topo com letra branca condensada em caixa-alta, um chão caiado e frio por baixo, tinta quase preta desenhando as peças, e bandeiras de guarda-vidas que dizem o estado de cada trecho. A nota de confiança não é um número solto num cartão: é a altura de uma bandeira num mastro de 0 a 100, e no mapa cada ponto é uma bandeira cravada na beira.\n\nA densidade é de ficha técnica legível no celular: 375 px é o alvo, blocos brancos empilhados com 14 px de respiro, números grandes em Barlow Condensed com algarismos tabulares, rótulos curtos em Barlow. O sistema é plano e gráfico, com contorno de 2 px em tinta nas peças que importam e sombra apenas suave para destacar o que flutua. Cor de status é sinal, não decoração.\n\nRecusa explícita: o painel azul-petróleo com cartões de KPI genéricos e pinos de mapa padrão.",
+    "overview": "A interface se comporta como a sinalização de uma praia guarnecida, vista em pleno sol. Cada tela abre com uma cena: céu claro, um sol baixo, o mar em três faixas de azul terminando numa linha de espuma, e o título da tela pintado numa placa azul de chapa, com rebites e dois postes de madeira fincados na areia. Por baixo, o chão é areia com grão, os blocos são papel quente, e tinta quase preta desenha as peças. Bandeiras de guarda-vidas dizem o estado de cada trecho: a nota de confiança é a altura de uma bandeira num mastro galvanizado de 0 a 100, e no mapa cada ponto é uma bandeira cravada na beira.\n\nA densidade é de ficha técnica legível no celular: 375 px é o alvo, blocos empilhados com 14 px de respiro, números grandes em Barlow Condensed com algarismos tabulares, rótulos curtos em Barlow. A luz tem direção: vem do alto à esquerda, e toda sombra cai quente, difusa, para baixo e para a direita. O contorno de 2 px em tinta continua dando a forma das peças que importam; a sombra só diz que algo está sob o sol. Cor de status é sinal, não decoração.\n\nA interface é a do produto, não a de um protótipo: nenhuma etiqueta de exemplo ou simulação aparece na tela. O que é real, encenado, exemplo ou proposta é dito uma vez, na folha \"Sobre esta versão\" e no README. A demo guiada é um atalho de apresentador, discreto no topo.\n\nRecusa explícita: o painel azul-petróleo com cartões de KPI genéricos e pinos de mapa padrão.",
     "keyCharacteristics": [
-      "Barra de placa azul fixa no topo, com borda inferior de 3 px em tinta.",
+      "Cena de abertura em toda tela: céu, sol, mar em camadas com espuma e o título numa placa azul pintada, fincada na areia por dois postes.",
+      "Chão de areia (#F1E9D8) com grão de ruído fractal; blocos em papel quente.",
+      "Sombra de sol: quente, difusa, deslocada para baixo e para a direita. Nunca dura.",
       "Bandeira recortada (polígono com entalhe em V) como forma assinatura em selos, mastro e marcadores.",
-      "Contorno de 2 px em tinta nas peças principais; 1 px em linha cinza nos blocos neutros.",
-      "Hachura diagonal para fator ainda não confirmado.",
+      "Contorno de 2 px em tinta nas peças principais; borda de 3 px em tinta na placa do topo, na placa do título e no pé do mapa.",
       "Barlow Condensed caixa-alta para títulos e números; Barlow 500 tabular no texto."
     ],
     "rules": [
       {
         "name": "The Bandeira Só Para Status Rule",
-        "body": "Vermelho, amarelo e verde existem para dizer crítico, atenção e estável. Não usar como acento decorativo; a única exceção construída é o amarelo como cor da própria demo guiada (progresso, título, selo de simulação).",
+        "body": "Vermelho, amarelo e verde existem para dizer crítico, atenção e estável. Não usar como acento decorativo. A única exceção construída é o amarelo na barra da demo (progresso e título), que é ferramenta do apresentador, não interface do produto. O sol da cena usa o seu próprio amarelo pálido (sol), nunca a bandeira.",
         "section": "colors"
       },
       {
         "name": "The Par Fundo e Texto Rule",
         "body": "Status sobre fundo claro usa sempre o par *-fundo com *-texto, nunca a bandeira pura como cor de texto.",
+        "section": "colors"
+      },
+      {
+        "name": "The Areia Quente Rule",
+        "body": "Neutros são quentes: areia por baixo, papel por cima, linha e sombra em terra. Não voltar ao cinza frio caiado.",
         "section": "colors"
       },
       {
@@ -521,26 +695,48 @@
         "section": "typography"
       },
       {
+        "name": "The Letra Pintada Rule",
+        "body": "Letra branca sobre chapa azul (título da placa, índice e título do painel da empresa) ganha um relevo vertical curto em azul-noite (`text-shadow: 0 2px 0 rgba(10,30,70,.35)`; 0 3px 0 no índice de 104px). O relevo é da tinta na chapa: não se aplica a texto sobre areia ou papel.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sombra de Sol Rule",
+        "body": "Toda sombra cai para baixo e para a direita, em terra quente, com desfoque largo e espalhamento negativo. Não existe sombra dura deslocada nem sombra cinza neutra.",
+        "section": "elevation"
+      },
+      {
         "name": "The Contorno Antes da Sombra Rule",
-        "body": "Uma peça importante ganha 2px de tinta; a sombra apenas acompanha. Não existe sombra dura deslocada.",
+        "body": "Uma peça importante ganha 2px de tinta; a sombra apenas acompanha.",
         "section": "elevation"
       }
     ],
     "dos": [
+      "Do abrir toda tela nova com a cena (céu, sol, mar com espuma e a placa do título fincada na areia); no mapa, sobrepor a placa ao mapa.",
       "Do usar a bandeira recortada como forma de status em selos, mastro e mapa.",
-      "Do contornar as peças principais com 2px em tinta (#14191C) e os blocos neutros com 1px em linha.",
+      "Do contornar as peças principais com 2px em tinta (#14191C) e deixar os blocos neutros com 1px em terra translúcida.",
+      "Do projetar sombras de sol: quentes, difusas, para baixo e para a direita (`--sombra`, `--sombra-alta`).",
       "Do manter alvos de toque com no mínimo 44px.",
       "Do escrever títulos em Barlow Condensed 700 caixa-alta e texto em Barlow 500 com algarismos tabulares.",
-      "Do marcar dado de exemplo e simulação com o rótulo tracejado de 3px.",
+      "Do dizer o que é real, encenado, exemplo ou proposta apenas na folha \"Sobre esta versão\" e no README.",
       "Do usar hachura diagonal para valor ainda não confirmado.",
-      "Do respeitar `prefers-reduced-motion`: animações e transições caem para quase zero e o pulso some."
+      "Do respeitar `prefers-reduced-motion`: animações e transições caem para quase zero, repetições param na primeira e o pulso some."
     ],
     "donts": [
-      "Don't usar vermelho, amarelo ou verde fora de status (exceção: o amarelo da demo guiada).",
+      "Don't pôr etiquetas de exemplo, simulação ou protótipo na tela (selos, faixas, rótulos tracejados), nem afirmar em qualquer tela que o agente já está em produção.",
+      "Don't usar vermelho, amarelo ou verde fora de status (exceção: progresso e título da barra da demo).",
       "Don't pôr a bandeira pura como cor de texto sobre fundo claro; use o par *-texto.",
+      "Don't voltar ao chão cinza frio ou ao branco puro; o chão é areia com grão e a superfície é papel quente.",
       "Don't montar painel azul-petróleo com cartões de KPI soltos nem pinos genéricos no mapa.",
-      "Don't usar sombra dura deslocada; a profundidade vem do contorno e da sombra difusa.",
-      "Don't usar Barlow Condensed em texto corrido ou em caixa baixa."
+      "Don't usar sombra dura deslocada nem sombra cinza neutra; a profundidade vem do contorno e da sombra de sol.",
+      "Don't usar Barlow Condensed em texto corrido ou em caixa baixa.",
+      "Don't dar destaque visual à demo: o botão Apresentar é contorno discreto, nunca o elemento mais forte da barra."
+    ],
+    "knownDrift": [
+      "**Tamanhos de fonte fora da escala:** o CSS usa muitos degraus intermediários (10.5, 11, 11.5, 12, 12.5, 13, 13.5, 14, 14.5, 16, 17, 19, 22, 24, 26px) e a tela da empresa tem `font-size` inline (13px e 13.5px) em dois subtítulos. Ao criar peças novas, usar os papéis da Hierarchy.",
+      "**Hexadecimais fixos nos gráficos SVG:** `graficos.js` repete as bandeiras em hex, usa #C99700 no limiar de atenção e #E8EAE5 (o antigo chão frio) na grade; os mapas do contrato e de reserva usam #ECE8DC para terra e #9AA3A7 para limites; as pranchas e a foto do relato têm paleta própria de ilustração. Ainda não seguem os tokens nem a virada para a areia quente.",
+      "**Hex fixo no CSS:** realce-novo (#EEF4FD) aparece literal em três regras; o degradê da chapa (#2A6BCC, #1B56AE), o tom intermediário do céu (#E3ECF3) e os azuis-gelo da barra e do painel (#D6E3F7, #CFE0F6) não são tokens. A borda dos blocos usa rgba de terra em vez de `--linha`.",
+      "**Sombra dura no logo:** a marca da barra usa `drop-shadow(2px 3px 0 ...)`, sem desfoque. Não é regra; não repetir.",
+      "**Rótulo tracejado no mapa:** o território proposto ainda leva o rótulo \"· proposta\" em caixa tracejada no mapa; é status comercial do território, não marca de dado de exemplo."
     ]
   }
 }
