@@ -1,1 +1,7 @@
 .vercel
+node_modules/
+dist/
+.taste-skill/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
