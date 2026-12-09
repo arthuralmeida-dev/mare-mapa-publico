@@ -19,6 +19,6 @@ STORY: A banca vê o Seu Jorge relatar, vê a bandeira subir até a nota, vê a 
 
 FIRST VIEWPORT: Celular 375: barra azul de placa com M.A.R.E, selo "Simulação · dados de exemplo" e botão "Iniciar demo" grande em tinta; abaixo, abas Pescador, Mapa, Gestor, Empresa (barra inferior fixa). Tela Pescador: conversa estilo WhatsApp e, ao fechar o relato, o cartão da nota com mastro de 0 a 100 à esquerda e fatores à direita.
 
-FORM: Sinalização de praia (bandeiras de guarda-vidas e placas azuis), candidato 4 da lista própria; seed: 5e61e1a10a27a77e. Raises: escala fixa de tamanho por nota (atlas), pranchas de mesma escala por maré (fólio), lista e mapa ligados (catálogo), hachura para não confirmado (ficha). Assinatura: bandeira no mastro que sobe com a nota; no mapa, cada ponto é uma bandeira cravada na beira.
+FORM: Sinalização de praia (bandeiras de guarda-vidas e placas azuis), candidato 4 da lista própria; seed:5e61e1a10a27a77e. Raises: escala fixa de tamanho por nota (atlas), pranchas de mesma escala por maré (fólio), lista e mapa ligados (catálogo), hachura para não confirmado (ficha). Assinatura: bandeira no mastro que sobe com a nota; no mapa, cada ponto é uma bandeira cravada na beira.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
